@@ -1,0 +1,49 @@
+age,weight,activity,disease
+1,8,3,None
+2,10,3,None
+3,12,2,Infection
+4,15,2,Infection
+5,18,2,Digestive Disorder
+6,20,1,Obesity
+7,22,1,Obesity
+8,25,1,Obesity
+2,9,3,None
+3,11,3,None
+4,14,2,Skin Allergy
+5,17,2,Infection
+6,19,1,Digestive Disorder
+7,21,1,Obesity
+8,24,1,Obesity
+1,7,3,None
+2,8,3,None
+3,13,2,Respiratory Issue
+4,16,2,Infection
+5,19,1,Obesity
+6,23,1,Obesity
+7,26,1,Obesity
+2,10,2,Skin Allergy
+3,12,2,Infection
+4,14,3,None
+5,18,2,Digestive Disorder
+6,21,1,Obesity
+7,23,1,Obesity
+8,27,1,Obesity
+1,6,3,None
+2,9,3,None
+3,11,2,Infection
+4,15,2,Skin Allergy
+5,20,1,Obesity
+6,24,1,Obesity
+7,28,1,Obesity
+2,10,3,None
+3,13,2,Respiratory Issue
+4,17,2,Infection
+5,22,1,Obesity
+6,25,1,Obesity
+7,29,1,Obesity
+1,7,3,None
+2,9,2,Digestive Disorder
+3,12,2,Infection
+4,16,2,Skin Allergy
+5,21,1,Obesity
+6,26,1,Obesity
